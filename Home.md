@@ -9,7 +9,9 @@ The software reads and presents the metadata inscribed in digital images EXIF in
 
 Since scaling is based on a pinhole camera model, lens distortion in non-metric cameras is not accounted for when scaling measurements. To deal with that problem, the application includes a module to self-calibrate the camera, that calculates the calibration parameters and optionally produces undistorted images.
 
+The application also includes a module for storing allometric expressions that can be called inside the software.
 
+Measurement and calculation results, and image metadata can be exported as a csv file and work sessions can be saved.
 
 
 
