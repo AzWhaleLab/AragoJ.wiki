@@ -7,7 +7,8 @@ The graphical user interface layout is composed of five areas:
 * The Info Panel is where the information about the image can be visualized. There are two tabs in this area:
      1.	The Metadata tab shows all the metadata contained in the image’s EXIF information.
      2.	The Layers tab is where the measurements information is shown during work with the image.
-![](http://pc.cd/ajk)
+
+[AragoJ GUI](https://my.pcloud.com/publink/show?code=XZBJku7ZbmjvP7CpN57FUxRdWDgFYQEsSoz7)
 
 
 
