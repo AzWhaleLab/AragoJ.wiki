@@ -11,6 +11,6 @@ The graphical user interface layout is composed of five areas:
 
 Test image
 
-![Image](https://github.com/franciscoaleixo/AragoJ/blob/master/wiki/whale.jpg)
+![Image](https://github.com/franciscoaleixo/AragoJ/blob/master/wiki/GUI.jpg)
 
 
