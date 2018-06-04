@@ -1,4 +1,4 @@
-The graphical user interface layout is composed of five areas:
+When AragoJ is started, the initial screen contains the following components:
 
 * The Menu Bar is used to manage sessions, import and export files, as well as to access and configure the different program modules and options.
 * The Navigation Panel is where all the images imported into a work session are listed. A thumbnail is shown beside the image name and image location.
