@@ -9,8 +9,7 @@ The graphical user interface layout is composed of five areas:
      2.	The Layers tab is where the measurements information is shown during work with the image.
 
 
-Test image
 
-![Image](https://github.com/franciscoaleixo/AragoJ/blob/master/wiki/GUI.jpg)
+![GUI](https://github.com/franciscoaleixo/AragoJ/blob/master/wiki/GUI.jpg)
 
 
