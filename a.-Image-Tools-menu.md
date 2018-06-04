@@ -1,1 +1,0 @@
-Presently there are five tools available in the Image Tools menu:
