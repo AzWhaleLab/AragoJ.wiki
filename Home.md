@@ -10,7 +10,7 @@ which can be freely translated to something like
 
  "(...) _and the photographic images being subjected in their formation to the rules of geometry, will allow, with the aid of a small amount of data, to reconstruct the exact dimensions of the most elevated, the most inaccessible parts of the buildings._"
 
-**AragoJ** is a user-friendly Java application to help in the work-flow of single-camera, close-range photogrammetry work, a technique that was developed in great part due to François Arago's vision.
+**AragoJ** is a user-friendly Java application to help in the work-flow of single-camera, close-range photogrammetry tasks, a technique that was developed in great part due to François Arago's vision.
 
 More about François Arago can be found in [Wikipedia](https://en.wikipedia.org/wiki/Fran%C3%A7ois_Arago) and the reading of his own account of his unbelievable early life is highly recommended either in the original [French](https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Fran%C3%A7ois_Arago/Tome_I/Histoire_de_ma_jeunesse) or translated to [English](https://www.biodiversitylibrary.org/bibliography/32813#/summary).
 
