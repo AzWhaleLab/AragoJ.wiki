@@ -19,4 +19,4 @@ This wiki is meant to help using AragoJ. It is divided in several sections that 
 
 ***
 
-¹Rapport de M. Arago sur le Daguerréotype, lu a la séance de la Chambre des Députés le 3 Julliet 1839, et à l'Académie des sciences séance du 19 Août. Available [here](https://books.google.pt/books?id=ZiTrAAAAMAAJ&pg=PA5&lpg=PA5&dq=Rapport+de+M.+Arago+sur+le+Daguerr%C3%A9otype,+lu+a+la+s%C3%A9ance+de+la+Chambre+des+D%C3%A9put%C3%A9s+le+3+Julliet+1839&source=bl&ots=gZWjJRZI0D&sig=qAsxjHiEiKDY7XBz80D7v7e3WeU&hl=en&sa=X&ved=0ahUKEwjD-Mrw_MPbAhUC7xQKHS6PCOUQ6AEIOjAC)
+¹Rapport de M. Arago sur le Daguerréotype, lu a la séance de la Chambre des Députés le 3 Julliet 1839, et à l'Académie des Sciences séance du 19 Août. Available [here](https://books.google.pt/books?id=ZiTrAAAAMAAJ&pg=PA5&lpg=PA5&dq=Rapport+de+M.+Arago+sur+le+Daguerr%C3%A9otype,+lu+a+la+s%C3%A9ance+de+la+Chambre+des+D%C3%A9put%C3%A9s+le+3+Julliet+1839&source=bl&ots=gZWjJRZI0D&sig=qAsxjHiEiKDY7XBz80D7v7e3WeU&hl=en&sa=X&ved=0ahUKEwjD-Mrw_MPbAhUC7xQKHS6PCOUQ6AEIOjAC)
