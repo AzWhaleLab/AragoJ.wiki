@@ -8,7 +8,7 @@ Domènec Francesc Joan Aragó, also know as François Arago, was a French Catala
 
 which can be freely translated to something like
 
- "(...) _and the photographic images being subjected in their formation to the rules of geometry, will allow, with the aid of a small amount of data, to reconstruct the exact dimensions of the most elevated, the most inaccessible parts of the buildings._".
+ "(...) _and the photographic images being subjected in their formation to the rules of geometry, will allow, with the aid of a small amount of data, to reconstruct the exact dimensions of the most elevated, the most inaccessible parts of the buildings._"
 
 **AragoJ** is a user-friendly Java application to help in the work-flow of single-camera, close-range photogrammetry work, a technique that was developed in great part due to François Arago's vision.
 
