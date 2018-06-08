@@ -1,5 +1,22 @@
 Welcome to the AragoJ wiki!
 
-This wiki is meant to help using AragoJ. It is divided in several sections that should allow anyone to understand the function of the different Tools and modules.
+**Why the name AragoJ?**
 
-The wiki is still under development. 
+Domènec Francesc Joan Aragó, also know as François Arago, was a French Catalan mathematician, physicist, geodesist, and astronomer. He is reportedly one of the first persons to understand the potential of photography as a powerful scientific and geodesy tool. As early as 1839, in one of his addresses¹ he stated
+
+ "(...) _et les images photographiques étant soumises dans leur formation aux règles de la géométrie, permettront, à l'aide d'un petit nombre de données, de remonter aux dimensions exactes des parties les pius élevées, les plus inaccessibles des édifices._ (...)" 
+
+which can be freely translated to something like
+
+ "(...) and the photographic images being subjected in their formation to the rules of geometry, will allow, with the aid of a small number of data, to reconstruct the exact dimensions of the most elevated, the most inaccessible parts of the buildings._ (...)".
+
+AragoJ is a user-friendly Java application to help in the work-flow of single-camera, close-range photogrammetry work, a technique that was developed in great part due to François Arago's vision.
+
+**What is in this wiki?**
+
+This wiki is meant to help using AragoJ. It is divided in several sections that should allow anyone to understand the function of the different Tools and modules in AragoJ. It will be updated frequently as new utilities are added to the program.
+
+
+***
+
+¹Rapport de M. Arago sur le Daguerréotype, lu a la séance de la Chambre des Députés le 3 Julliet 1839, et à l'Académie des sciences séance du 19 Août. Available [here](https://books.google.pt/books?id=ZiTrAAAAMAAJ&pg=PA5&lpg=PA5&dq=Rapport+de+M.+Arago+sur+le+Daguerr%C3%A9otype,+lu+a+la+s%C3%A9ance+de+la+Chambre+des+D%C3%A9put%C3%A9s+le+3+Julliet+1839&source=bl&ots=gZWjJRZI0D&sig=qAsxjHiEiKDY7XBz80D7v7e3WeU&hl=en&sa=X&ved=0ahUKEwjD-Mrw_MPbAhUC7xQKHS6PCOUQ6AEIOjAC)
