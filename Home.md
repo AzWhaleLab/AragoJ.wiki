@@ -4,11 +4,11 @@ Welcome to the AragoJ wiki!
 
 Domènec Francesc Joan Aragó, also know as François Arago, was a French Catalan mathematician, physicist, geodesist, and astronomer. He is reportedly one of the first persons to understand the potential of photography as a powerful scientific and geodesy tool. As early as 1839, in one of his addresses¹ he stated
 
- "(...) _et les images photographiques étant soumises dans leur formation aux règles de la géométrie, permettront, à l'aide d'un petit nombre de données, de remonter aux dimensions exactes des parties les pius élevées, les plus inaccessibles des édifices._ (...)" 
+ "(...) _et les images photographiques étant soumises dans leur formation aux règles de la géométrie, permettront, à l'aide d'un petit nombre de données, de remonter aux dimensions exactes des parties les pius élevées, les plus inaccessibles des édifices._" 
 
 which can be freely translated to something like
 
- "(...) and the photographic images being subjected in their formation to the rules of geometry, will allow, with the aid of a small amount of data, to reconstruct the exact dimensions of the most elevated, the most inaccessible parts of the buildings._ (...)".
+ "(...) _and the photographic images being subjected in their formation to the rules of geometry, will allow, with the aid of a small amount of data, to reconstruct the exact dimensions of the most elevated, the most inaccessible parts of the buildings._".
 
 **AragoJ** is a user-friendly Java application to help in the work-flow of single-camera, close-range photogrammetry work, a technique that was developed in great part due to François Arago's vision.
 
