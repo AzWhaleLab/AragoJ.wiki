@@ -16,7 +16,7 @@ More about François Arago can be found in [Wikipedia](https://en.wikipedia.org/
 
 **What is in this wiki?**
 
-This wiki is meant to help using **AragoJ**. It is divided in several sections that should allow anyone to understand the function of the different Tools and modules in **AragoJ**. It will be updated frequently as new utilities are added to the program.
+This wiki is meant to help using **AragoJ**. It is divided in several sections that should allow anyone to understand the function of the different tools and modules in **AragoJ**. It will be updated frequently as new utilities are added to the program.
 
 
 ***
