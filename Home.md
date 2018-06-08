@@ -2,7 +2,7 @@ Welcome to the AragoJ wiki!
 
 **Why the name AragoJ?**
 
-Domènec Francesc Joan Aragó, also know as François Arago, was a French Catalan mathematician, physicist, geodesist, and astronomer. He is reportedly one of the first persons to understand the potential of photography as a powerful scientific and geodesy tool. As early as 1839, in one of his addresses¹ he stated
+Domènec Francesc Joan Aragó, also know as François Arago, was a French Catalan mathematician, physicist, geodesist, and astronomer. He is reportedly one of the first persons to understand the potential of photography as a powerful scientific and geodesy tool. As early as 1839 (the same year the daguerreotype was announced), in one of his addresses¹ he stated
 
  "(...) _et les images photographiques étant soumises dans leur formation aux règles de la géométrie, permettront, à l'aide d'un petit nombre de données, de remonter aux dimensions exactes des parties les pius élevées, les plus inaccessibles des édifices._" 
 
