@@ -1,1 +1,0 @@
-The effect of lens distortion can be corrected for using a previously saved calibration model. 
