@@ -1,6 +1,6 @@
 Welcome to the AragoJ wiki!
 
-**Why the name AragoJ?**
+## Why the name AragoJ?
 
 Domènec Francesc Joan Aragó, aka François Arago, was a French Catalan mathematician, physicist, geodesist, and astronomer. He is reportedly one of the first persons to understand the potential of photography as a powerful scientific and geodesy tool. As early as 1839 (the same year the daguerreotype was presented to the public), in one of his addresses¹ championing this new technology he stated
 
@@ -14,7 +14,7 @@ which can be freely translated to something like
 
 More about François Arago can be found in [Wikipedia](https://en.wikipedia.org/wiki/Fran%C3%A7ois_Arago) and the reading of his own account of his unbelievable early life is highly recommended either in the original [French](https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Fran%C3%A7ois_Arago/Tome_I/Histoire_de_ma_jeunesse) or translated to [English](https://www.biodiversitylibrary.org/bibliography/32813#/summary).
 
-**What is in this wiki?**
+## What is in this wiki?
 
 This wiki is meant to help using **AragoJ**. It is divided in several sections that should allow anyone to understand the function of the different tools and modules in **AragoJ**. It will be updated frequently as new utilities are added to the program.
 
