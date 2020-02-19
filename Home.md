@@ -20,7 +20,12 @@ This wiki is meant to help using **AragoJ**. It is divided in several sections t
 
 A printable pdf version of this **[Manual](https://github.com/AzWhaleLab/AragoJ/blob/master/wiki/AragoJ_0_6_1.pdf)** is also available.
 
-NOTICE: Some tools and functionalities in V 0.6 are not yet covered in this wiki. We are working to update it to the latest version.
+## CITATION
+Aleixo, F., O’Callaghan, S. A., Ducla Soares, L., Nunes, P., Prieto, R. 2020. AragoJ – A free, open-source software to aid single camera photogrammetry studies. Methods in Ecology and Evolution. **(DOI: 10.1111/2041-210X.13376.] (https://besjournals.onlinelibrary.wiley.com/doi/abs/10.1111/2041-210X.13376)**
+
+
+##NOTICE:
+Some tools and functionalities in V 0.6 are not yet covered in this wiki. We are working to update it to the latest version. The PDF version of the Manual is up to date and can be downloaded from **[HERE](https://github.com/AzWhaleLab/AragoJ/blob/master/wiki/AragoJ_0_6_1.pdf)**
 
 ***
 
