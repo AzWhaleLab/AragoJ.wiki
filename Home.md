@@ -25,7 +25,7 @@ Aleixo, F., O’Callaghan, S. A., Ducla Soares, L., Nunes, P., Prieto, R. 2020. 
 
 
 ## NOTICE
-Some tools and functionalities in V 0.6 are not yet covered in this wiki. We are working to update it to the latest version. The PDF version of the Manual is up to date and can be downloaded from **[HERE](https://github.com/AzWhaleLab/AragoJ/blob/master/wiki/AragoJ_0_6_1.pdf)**
+Some tools and functionalities in V 0.6.1 are not yet covered in this wiki. We are working to update it to the latest version. The pdf version of the Manual is up to date and can be downloaded from **[here](https://github.com/AzWhaleLab/AragoJ/blob/master/wiki/AragoJ_0_6_1.pdf)**
 
 ***
 
